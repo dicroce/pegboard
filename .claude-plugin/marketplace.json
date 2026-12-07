@@ -1,0 +1,5 @@
+{
+  "name": "pegboard",
+  "owner": { "name": "Tony Di Croce" },
+  "plugins": [{ "name": "pegboard", "source": "./" }]
+}

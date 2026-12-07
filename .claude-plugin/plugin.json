@@ -1,0 +1,7 @@
+{
+  "name": "pegboard",
+  "version": "0.1.0",
+  "description": "A panel beside the chat that lists your Claude Code skills and runs one at a press",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
