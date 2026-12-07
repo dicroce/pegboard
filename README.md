@@ -4,9 +4,13 @@ A panel beside the Claude Code chat that lists your skills and runs one at a pre
 
 Claude Code skills are folders with a `SKILL.md`. They are easy to forget: the only built-in list is the menu that appears when you type `/`. Pegboard draws them as a panel, grouped by category, each with a button. Because the panel reads the skills folders from disk, a skill that Claude adds or removes shows up without any change to Pegboard itself.
 
-Status: early. Built and tried in the VS Code extension on Windows.
+Status: early. Built and tried in the VS Code extension and the terminal on Windows.
 
 ![Pegboard open beside the Claude Code chat in VS Code](screenshots/vscode.png)
+
+In a terminal session the same panel is drawn as text, to the right of the conversation:
+
+![Pegboard in a Claude Code terminal session](screenshots/text_pegboard.png)
 
 ## What it shows
 
